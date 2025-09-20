@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Javier Franco Foto</title>
+  <style>
+    body {
+      background: #dc5548;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    h1 {
+      color: #fff;
+      font-size: 3rem;
+      font-family: monospace;
+      letter-spacing: 2px;
+      text-align: center;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Javier Franco Foto</h1>
+</body>
+</html>
